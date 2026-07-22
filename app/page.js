@@ -1,65 +1,127 @@
 import Image from "next/image";
+import { IoPersonSharp, IoSearch } from "react-icons/io5";
+import Link from "next/link"
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
+    <main className="bg-gray-800">
+      <div className="flex items-center justify-between px-4 py-3 bg-white shadow-md">
+        <div className="text-emerald-600 text-[34px] font-extrabold font-serif">
+          SmartSave
+        </div>
+
+        <div className="flex items-center gap-2">
+          <Link href="/signin" className="bg-emerald-600 px-3 py-1 text-[11px] text-white font-bold rounded-lg hover:bg-gray-300 hover:text-emerald-600 transition-all">
+            Sign In
+          </Link>
+          <Link href="/signup" className="bg-emerald-600 px-3 py-1 text-[11px] text-white font-bold rounded-lg hover:bg-gray-300 hover:text-emerald-600 transition-all">
+            Create free account
+          </Link>
+        </div>
+      </div>
+
+
+      <div className="bg-[url('/happy-client.webp')] bg-no-repeat bg-right h-screen flex items-center">
+        <div className="px-10 md:px-20 lg:px-28">
+          <h1 className="text-6xl text-white font-semibold leading-tight mb-5">
+            Save Smart,<br /> Achieve More
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="text-white text-2xl md:text-base">
+            SmartSave helps you plan, automate, grow your <br />savings and achieve financial goals with ease.<br />
+            Whether it's for a trip, tuition, or even investment, we've got you covered.
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <div className="flex gap-4 mt-5">
             <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+            src="/appstoreimage.png"
+            alt="appstoreimage"
+            width={120}
+            height={40}
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            <Image
+            src="/googleplayimage.png"
+            alt="googleimage"
+            width={120}
+            height={40}
+            />
+
+          </div>
+          <button className="mt-7 w-[130px] h-[45px] bg-white border border-emerald-600 text-emerald-800 rounded-3xl font-semibold hover:bg-emerald-600 hover:text-white transition-all">
+            Learn More
+          </button>
         </div>
-      </main>
-    </div>
+      </div>
+
+    
+      <div className="bg-white h-[500px] flex items-center justify-between px-10 md:px-20 lg:px-32">
+        <div className="max-w-md">
+          <h1 className="text-4xl font-bold text-emerald-600 mb-4">
+            Automate Your Savings
+          </h1>
+          <p className="text-gray-700 text-sm md:text-base mb-5">
+            Set saving targets, schedule deposits, and watch your progress grow, all from one intuitive dashboard.
+          </p>
+          <button className="w-[130px] h-[45px] bg-emerald-600 text-white rounded-3xl font-semibold hover:bg-emerald-600 transition-all">
+            Get Started
+          </button>
+        </div>
+        <div className=" flex items-center justify-center relative h-[420px] w-[650px] bg-emerald-500 rounded-tr-4xl rounded-bl-4xl">
+          <div className="overflow-hidden h-[400px] w-[500px] rounded-2xl bg-gray-800 shadow-lg">
+            <Image
+            src="/slider5.png"
+            alt="smartsaveoptions"
+            width={500}
+            height={400}
+            />
+
+            <div className="absolute top-6 left-10">
+              <Image
+              src="/Save tiptab1.png"
+              alt="Save tiptab1.png"
+              width={180}
+              height={70}
+              />
+            </div>
+            <div className="absolute top-25 left-1">
+              <Image
+              src="/Save tiptab2.png"
+              alt="Save tiptab2.png"
+              width={160}
+              height={50}
+              />
+            </div>
+            <div className="absolute top-20 right-1">
+              <Image
+              src="/Save tiptab3.png"
+              alt="Save tiptab3.png"
+              width={160}
+              height={50}
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="flex bg-emerald-600 justify-center items-center">
+        <div className="h-[450px] flex flex-col justify-center px-10 md:px-20 lg:px-32 text-white">
+          <h1 className="text-4xl font-bold mb-5">Grow with Purpose</h1>
+          <p className="text-xl mb-7">
+            SmartSave empowers your financial discipline. Build lasting habits,<br/>
+            earn interests, and make your money work for you.
+          </p>
+          <button className="w-[130px] h-[45px] bg-white text-emerald-600 rounded-3xl font-semibold hover:bg-gray-100 transition-all">
+            Join Now
+          </button>
+        </div>
+
+        <div>
+          <Image
+              src="/man-pointing easier on app.png"
+              alt="easier on app.png"
+              width={400}
+              height={500}
+              />
+        </div>
+      </div>
+    </main>
   );
 }
